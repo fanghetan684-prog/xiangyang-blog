@@ -35,6 +35,16 @@ const prefix = process.argv[3] || "shots";
     try {
       await p.goto(url);
       await see(".post");
+      await p.evaluate(async () => {
+        const lake = new Image();
+        lake.src = getComputedStyle(
+          document.querySelector("section"),
+        ).backgroundImage.match(/url\("([^"]+)"\)/)[1];
+        await Promise.all([
+          lake.decode(),
+          document.querySelector(".panel img").decode(),
+        ]);
+      });
       await shot("home");
       assert.equal(await p.locator(".post").count(), 4);
       if (online) await see("text=云端文章");
@@ -87,6 +97,8 @@ const prefix = process.argv[3] || "shots";
       await fill(".writing", "观察页面刷新前后，列表中同一条记录的变化。");
       await p.keyboard.press("Control+a");
       await click("text=加粗");
+      await p.locator("summary").click();
+      await p.evaluate(() => scrollTo(0, 0));
       await shot("editor");
       await click("form .primary");
       await see(".body b");
