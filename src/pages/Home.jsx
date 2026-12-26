@@ -83,7 +83,7 @@ export default function Home() {
                     <div className="meta">
                       <CalendarOutlined /> {p.date.slice(0, 10)}　
                       <FolderOpenOutlined /> {p.cat} · {p.author}
-                      {p.demo ? " · 示例" : ""}
+                      {p.demo && !p.personal ? " · 示例" : ""}
                     </div>
                     <p>{p.summary}</p>
                     <small>

@@ -323,7 +323,7 @@ function App() {
         <h2>{p.title}</h2>
         <small>
           {p.author}
-          {p.demo ? " · 示例文章" : ""} · {p.date.slice(0, 10)} · {p.cat}　
+          {p.demo && !p.personal ? " · 示例文章" : ""} · {p.date.slice(0, 10)} · {p.cat}　
           {p.tags
             .split(/[,，]/)
             .filter(Boolean)
