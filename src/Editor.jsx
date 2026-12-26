@@ -20,8 +20,10 @@ export function clean(html) {
   return root.innerHTML;
 }
 export const validCover = (url) =>
-  typeof url === "string" &&
-  /^data:image\/(jpeg|png|webp);base64,[a-z0-9+/=]+$/i.test(url);
+  (typeof url === "string" &&
+    /^covers\/(dog|sky|court|lights|sunset)\.jpg$/.test(url)) ||
+  (typeof url === "string" &&
+    /^data:image\/(jpeg|png|webp);base64,[a-z0-9+/=]+$/i.test(url));
 function Cover({ cover, set }) {
   async function pick(e) {
     const file = e.target.files[0];

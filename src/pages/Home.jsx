@@ -93,7 +93,10 @@ export default function Home() {
                   {validCover(p.cover) && (
                     <div
                       className="thumb custom"
-                      style={{ backgroundImage: "url(" + p.cover + ")" }}
+                      style={{
+                        backgroundPosition: p.demo ? p.position : undefined,
+                        backgroundImage: "url(" + p.cover + ")",
+                      }}
                     >
                       <RightOutlined />
                     </div>

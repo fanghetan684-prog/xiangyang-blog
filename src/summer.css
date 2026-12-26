@@ -399,7 +399,8 @@ h4 {
   display: block;
   width: 100%;
   height: auto;
-  max-height: 380px;
+  max-height: 480px;
+  object-fit: contain;
   border-radius: 12px;
   margin: 15px 0;
 }

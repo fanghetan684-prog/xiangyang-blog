@@ -42,6 +42,11 @@ const prefix = process.argv[3] || "shots";
         ).backgroundImage.match(/url\("([^"]+)"\)/)[1];
         await Promise.all([
           lake.decode(),
+          ...Array.from(document.querySelectorAll(".thumb.custom"), (el) => {
+            const img = new Image();
+            img.src = getComputedStyle(el).backgroundImage.slice(5, -2);
+            return img.decode();
+          }),
           document.querySelector(".panel img").decode(),
         ]);
       });
@@ -50,7 +55,7 @@ const prefix = process.argv[3] || "shots";
       if (online) await see("text=云端文章");
       await click(".ant-pagination-item-2");
       await see(".ant-pagination-item-2.ant-pagination-item-active");
-      await fill(".search input", "满屏紫");
+      await fill(".search input", "鼻子多露");
       await click('.tools button:has-text("技术笔记")');
       await p.selectOption(".search select", "2026-12");
       await see(".post");

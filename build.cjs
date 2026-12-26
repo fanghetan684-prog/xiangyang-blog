@@ -41,6 +41,15 @@ webpack(
           fs.readFileSync("public/lake.webp").toString("base64"),
       );
     fs.writeFileSync("dist/index.html", html);
+    fs.cpSync("public/covers", "dist/covers", { recursive: true });
+    let bundle = fs.readFileSync("dist/app.js", "utf8");
+    for (const file of fs.readdirSync("public/covers")) {
+      bundle = bundle.replaceAll(
+        "covers/" + file,
+        "data:image/jpeg;base64," +
+          fs.readFileSync("public/covers/" + file).toString("base64"),
+      );
+    }
     fs.writeFileSync(
       "Xiangyang-Pro.html",
       html
@@ -53,9 +62,7 @@ webpack(
           '<script src="app.js"></script>',
           () =>
             "<script>" +
-            fs
-              .readFileSync("dist/app.js", "utf8")
-              .replace(/<\/script/gi, "<\\/script") +
+            bundle.replace(/<\/script/gi, "<\\/script") +
             "</script>",
         ),
     );

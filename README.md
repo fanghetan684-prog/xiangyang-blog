@@ -22,7 +22,7 @@ npm run single 用 Webpack 和 Babel 生成 Xiangyang-Pro.html，双击使用本
 
 ## 演示路线
 
-1. 首页四条一页。选择技术笔记，输入“满屏紫”，再选择 2026-12，点进详情。内置 5 篇均为示例，日期为演示日期。
+1. 首页四条一页。选择技术笔记，输入“鼻子多露”，再选择 2026-12，点进详情。内置 5 篇均为示例，日期为演示日期。
 2. 点写文章，注册 2 至 16 位中文、字母、数字或下划线昵称，使用 6 至 40 位测试密码。登录后回到原页面。点击我的可保存本机简介与邮箱。
 3. 添加分类，输入标签按回车。选择封面，选中正文后点加粗，发布后刷新查看，详情页可编辑或确认删除。
 4. 归档按年月展开，条形图统计分类和最近六个有文章的月份。附加功能包括移动布局、深浅色持久化、组合筛选和支持减弱动效的页面过渡。
@@ -36,4 +36,4 @@ npm run single 用 Webpack 和 Babel 生成 Xiangyang-Pro.html，双击使用本
 
 ## 来源
 
-基于已有课程项目继续开发，布局参考 [Fuwari](https://github.com/saicaca/fuwari) 的视觉风格。头像和湖景沿用项目原件，未核实其原始授权，未另行授予转载许可。无配图的文章使用纯文字卡片。主要依赖为 [React](https://github.com/facebook/react)、[Ant Design](https://github.com/ant-design/ant-design)、[Ant Design Icons](https://github.com/ant-design/ant-design-icons)、[React Router](https://github.com/remix-run/react-router)，依赖许可文本见 public/licenses.txt，版本见 package-lock.json。
+基于已有课程项目继续开发，布局参考 [Fuwari](https://github.com/saicaca/fuwari) 的视觉风格。头像和湖景沿用项目原件，未核实其原始授权，未另行授予转载许可。五篇使用博主提供的实拍照片。无配图的文章使用纯文字卡片。主要依赖为 [React](https://github.com/facebook/react)、[Ant Design](https://github.com/ant-design/ant-design)、[Ant Design Icons](https://github.com/ant-design/ant-design-icons)、[React Router](https://github.com/remix-run/react-router)，依赖许可文本见 public/licenses.txt，版本见 package-lock.json。
