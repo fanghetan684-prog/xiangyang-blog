@@ -222,7 +222,7 @@ function App() {
     if (!user || (old && !owns(old))) throw Error("无权操作");
     item.owner = owner;
     if (endpoint && item.cover.length > 30000) {
-      if (!confirm("封面较大，是否仅发布正文并使用默认封面？"))
+      if (!confirm("封面较大，是否不带封面发布？"))
         throw Error("已取消");
       item.cover = "";
     }

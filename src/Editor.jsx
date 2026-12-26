@@ -43,7 +43,7 @@ function Cover({ cover, set }) {
   }
   return (
     <details>
-      <summary>文章封面 · {cover ? "已选择" : "默认湖景"}</summary>
+      <summary>文章封面 · {cover ? "已选择" : "无封面"}</summary>
       <input
         type="file"
         accept="image/jpeg,image/png,image/webp"
@@ -53,7 +53,7 @@ function Cover({ cover, set }) {
         <>
           <img className="cover" src={cover} />
           <button type="button" onClick={() => set("")}>
-            恢复默认
+            移除封面
           </button>
         </>
       )}

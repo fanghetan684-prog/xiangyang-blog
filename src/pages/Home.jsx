@@ -90,20 +90,14 @@ export default function Home() {
                       <TagOutlined /> {p.tags || p.author}
                     </small>
                   </div>
-                  <div
-                    className={
-                      validCover(p.cover)
-                        ? "thumb custom"
-                        : "thumb t" + cats.indexOf(p.cat)
-                    }
-                    style={
-                      validCover(p.cover)
-                        ? { backgroundImage: "url(" + p.cover + ")" }
-                        : undefined
-                    }
-                  >
-                    <RightOutlined />
-                  </div>
+                  {validCover(p.cover) && (
+                    <div
+                      className="thumb custom"
+                      style={{ backgroundImage: "url(" + p.cover + ")" }}
+                    >
+                      <RightOutlined />
+                    </div>
+                  )}
                 </a>
               </Card>
             </article>

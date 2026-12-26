@@ -50,7 +50,7 @@ const prefix = process.argv[3] || "shots";
       if (online) await see("text=云端文章");
       await click(".ant-pagination-item-2");
       await see(".ant-pagination-item-2.ant-pagination-item-active");
-      await fill(".search input", "字符串 false");
+      await fill(".search input", "满屏紫");
       await click('.tools button:has-text("技术笔记")');
       await p.selectOption(".search select", "2026-12");
       await see(".post");
