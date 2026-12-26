@@ -1,23 +1,25 @@
 {
   "name": "xiangyang-blog",
   "private": true,
+  "type": "module",
   "scripts": {
-    "build": "node build.cjs",
-    "start": "node build.cjs && node serve.cjs",
-    "test": "node test.cjs"
+    "start": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --port 5193 --strictPort",
+    "single": "node build.cjs",
+    "test": "node api-test.cjs && node test.cjs"
   },
   "dependencies": {
     "@ant-design/icons": "^6.0.0",
     "antd": "^6.0.0",
-    "react": "19.2.0",
-    "react-dom": "19.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "react-router-dom": "^7.0.0"
   },
   "devDependencies": {
     "@babel/core": "7.28.4",
     "@babel/preset-react": "7.27.1",
     "babel-loader": "8.4.1",
-    "jsdom": "16.7.0",
     "playwright": "^1.66.1",
     "prettier": "^3.10.3",
     "vite": "^7.3.8",

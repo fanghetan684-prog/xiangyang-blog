@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/src/
+!/public/
+!/package*.json
+!/index.html
+!/vite.config.mjs
+!/build.cjs
+!/*test.cjs
+!/README.md
+!/NOTICE.md
+.env*
+node_modules/
+*.log
